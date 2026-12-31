@@ -194,7 +194,7 @@ const cv=document.getElementById('sky'),cx=cv.getContext('2d');let W,H,dpr,rip=[
 const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const COL=['#FF5B1F','#FF5B1F','#0F8B8D','#0F8B8D','#14110F','#14110F','#14110F'];
 function layout(){dpr=Math.min(devicePixelRatio||1,2);const r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);mobile=W<700;
- const P=mobile?[[.58,.72],[.2,.86],[.75,.92],[.2,.64],[.9,.64],[.45,.96],[.38,.8]]:[[.7,.5],[.88,.8],[.5,.84],[.62,.16],[.88,.2],[.3,.92],[.94,.64]];
+ const P=mobile?[[.58,.72],[.2,.86],[.75,.86],[.2,.64],[.9,.64],[.45,.96],[.38,.8]]:[[.7,.5],[.88,.8],[.5,.84],[.62,.16],[.88,.2],[.3,.92],[.94,.64]];
  const sc=Math.min(1.25,W/800)*(mobile?.85:1);
  rip=WAVES.map((w,i)=>({i:i,x:P[i][0]*W,y:P[i][1]*H,R:(34+w.s*3.6)*Math.max(.55,sc),l:w.l,s:w.s,c:COL[i],ph:i*.7,user:false}));}
 function tick(now){const t=(now-t0)/1000;cx.clearRect(0,0,W,H);cx.lineWidth=3;
