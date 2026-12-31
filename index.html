@@ -18,7 +18,8 @@ body{background:var(--paper);color:var(--ink);font:19px/1.55 Fraunces,Georgia,se
 .disp,h1,h2{font-family:Anton,Impact,"Arial Narrow Bold",sans-serif;font-weight:400;text-transform:uppercase;line-height:.95;letter-spacing:.005em}
 .mono,small,.tag,.plaque,footer,.n,b.pct,nav a{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace}
 a{color:inherit}
-section{position:relative;padding:12vh 24px;overflow:hidden}
+section{position:relative;padding:min(12vh,96px) 24px;overflow:hidden}
+@media(max-width:700px){section{padding:64px 22px}.lesson{margin:20px 0}.frames{gap:44px}.dotsec .dots{margin-top:18px}}
 .in{max-width:680px;margin:0 auto;position:relative;z-index:2}
 .wide{max-width:1040px}
 .tag{font-size:13px;letter-spacing:.08em;text-transform:uppercase;display:inline-block;border:2px solid currentColor;padding:2px 8px;margin-bottom:22px;transform:rotate(-1.5deg)}
